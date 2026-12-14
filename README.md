@@ -1,4 +1,6 @@
 <picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/banner-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/banner-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
   <img src="./banner-light.svg" width="100%" alt="Thiago Victoria — Economist · Data Analyst. Idea, process, data and decision, each powered by AI." />
 </picture>
@@ -18,28 +20,20 @@
 
 ### 🛠️ Tech stack
 
-<table>
-  <tr>
-    <th align="center" width="200">BI & Analytics</th>
-    <th align="center" width="200">Data & Cloud</th>
-    <th align="center" width="200">Development</th>
-    <th align="center" width="200">Process & Design</th>
-    <th align="center" width="200">AI</th>
-  </tr>
-  <tr>
-    <td align="center" width="200" nowrap><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/microsoft-power-bi.svg" height="25" alt="Power BI · DAX" title="Power BI · DAX" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&#8239;<img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/microsoft-excel.svg" height="25" alt="Excel" title="Excel" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&#8239;<img src="https://raw.githubusercontent.com/microsoft/vscode-fabric/main/extension/resources/fabric.png" height="25" alt="Microsoft Fabric" title="Microsoft Fabric" /></td>
-    <td align="center" width="200" nowrap><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuresqldatabase/azuresqldatabase-original.svg" height="25" alt="Azure SQL" title="Azure SQL" />&nbsp;&nbsp;&nbsp;&nbsp;&#8239;<img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/databricks-icon.svg" height="25" alt="Databricks" title="Databricks" />&nbsp;&nbsp;&nbsp;&nbsp;&#8239;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/aws-light.svg" /><img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/aws.svg" height="25" alt="AWS" title="AWS" /></picture></td>
-    <td align="center" width="200" nowrap><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/python.svg" height="25" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/git-icon.svg" height="25" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/github-light.svg" /><img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/github.svg" height="25" alt="GitHub" title="GitHub" /></picture></td>
-    <td align="center" width="200" nowrap><img src="https://releasenotes.bizagi.com/files/live/sites/docs-bizagi/files/Releases/Modeler/Modeler%20version%204.3/bizagi-modeler.png" height="25" alt="Bizagi Modeler (BPMN)" title="Bizagi Modeler (BPMN)" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&#8239;<img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/figma.svg" height="25" alt="Figma" title="Figma" /></td>
-    <td align="center" width="200" nowrap><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/claude-icon.svg" height="25" alt="Claude" title="Claude" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/openai-light.svg" /><img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/main/svg/openai.svg" height="25" alt="ChatGPT" title="ChatGPT" /></picture>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/google-gemini-icon.svg" height="25" alt="Gemini" title="Gemini" /></td>
-  </tr>
-</table>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stack-mobile-dark.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/stack-mobile-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-desktop-dark.svg" />
+  <img src="./assets/stack-desktop-light.svg" width="100%" alt="Tech stack — BI and Analytics: Power BI, Excel, Microsoft Fabric · Data and Cloud: Azure SQL, Databricks, AWS · Development: Python, Git, GitHub · Process and Design: Bizagi, Figma · AI: Claude, ChatGPT, Gemini" />
+</picture>
 
 ---
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-left-dark.svg" /><img src="./assets/footer-left-light.svg" align="left" height="44" alt="Let&#39;s connect — open to opportunities" /></picture>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-left-dark.svg" /><img src="./assets/footer-left-light.svg" height="44" alt="Let&#39;s connect — open to opportunities" /></picture>
+</p>
 
-<p align="right">
+<p align="center">
   <a href="https://www.linkedin.com/in/thiagovictoria/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-linkedin-dark.svg" /><img src="./assets/icon-linkedin-light.svg" height="36" alt="LinkedIn" title="LinkedIn" /></picture></a>
   &nbsp;
   <a href="mailto:thif.victoria@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icon-email-dark.svg" /><img src="./assets/icon-email-light.svg" height="36" alt="Email" title="Email" /></picture></a>
