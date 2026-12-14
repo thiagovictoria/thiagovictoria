@@ -1,6 +1,10 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/banner-mobile.svg" />
-  <img src="./assets/banner.svg" width="100%" alt="Thiago Victoria — Economist · Data Analyst. Idea, process, data and decision, each powered by AI." />
+  <source media="(max-width: 600px)" srcset="./assets/banner-mobile-dark.svg" />
+  <img src="./assets/banner-dark.svg#gh-dark-mode-only" width="100%" alt="Thiago Victoria — Economist · Data Analyst. Idea, process, data and decision, each powered by AI." />
+</picture>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/banner-mobile-light.svg" />
+  <img src="./assets/banner-light.svg#gh-light-mode-only" width="100%" alt="Thiago Victoria — Economist · Data Analyst. Idea, process, data and decision, each powered by AI." />
 </picture>
 
 ---
@@ -19,8 +23,12 @@
 ### 🛠️ Tech stack
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg" />
-  <img src="./assets/stack-desktop.svg" width="100%" alt="Tech stack — BI and Analytics: Power BI, Excel, Microsoft Fabric · Data and Cloud: Azure SQL, Databricks, AWS · Development: Python, Git, GitHub · Process and Design: Bizagi, Figma · AI: Claude, ChatGPT, Gemini" />
+  <source media="(max-width: 600px)" srcset="./assets/stack-mobile-dark.svg" />
+  <img src="./assets/stack-desktop-dark.svg#gh-dark-mode-only" width="100%" alt="Tech stack — BI and Analytics: Power BI, Excel, Microsoft Fabric · Data and Cloud: Azure SQL, Databricks, AWS · Development: Python, Git, GitHub · Process and Design: Bizagi, Figma · AI: Claude, ChatGPT, Gemini" />
+</picture>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/stack-mobile-light.svg" />
+  <img src="./assets/stack-desktop-light.svg#gh-light-mode-only" width="100%" alt="Tech stack — BI and Analytics: Power BI, Excel, Microsoft Fabric · Data and Cloud: Azure SQL, Databricks, AWS · Development: Python, Git, GitHub · Process and Design: Bizagi, Figma · AI: Claude, ChatGPT, Gemini" />
 </picture>
 
 ---
